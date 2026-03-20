@@ -1,0 +1,5 @@
+{
+  "name": "PFS Flow Calculator",
+  "description": "Hagen-Poiseuille flow calculator for pre-filled syringes and needles, optimized for pharmaceutical and medical device engineering.",
+  "requestFramePermissions": []
+}
